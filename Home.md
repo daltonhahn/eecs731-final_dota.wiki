@@ -24,5 +24,8 @@
 
 
 ## Data Collected
+1. Hit API according to the three steps described above and stored collected data in Amazon S3 bucket
+    * Bucket has public read access, so everyone should be able to download the data collected
+2. Find the links for the data along with some general information on what was collected [HERE](s3-data)
 
 ## Ideas for Processing and Performing Analysis
