@@ -6,9 +6,9 @@
 * In order to collect all relevant pro-match metadata for the project, this API was called using all match_ids to collect the entirety of the dataset relevant to our study
 
 ## Data Collected
-* International Pro_Match Data - [s3://dota-match-ids/promatch_csvs/international_promatch_data.csv](s3://dota-match-ids/promatch_csvs/international_promatch_data.csv)
-* Premier Pro_Match Data - [s3://dota-match-ids/promatch_csvs/premier_promatch_data.csv](s3://dota-match-ids/promatch_csvs/premier_promatch_data.csv)
-* Professional Pro_Match Data - [s3://dota-match-ids/promatch_csvs/professional_promatch_data.csv](s3://dota-match-ids/promatch_csvs/professional_promatch_data.csv)
+* International Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/international_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/international_promatch_data.csv)
+* Premier Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/premier_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/premier_promatch_data.csv)
+* Professional Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/professional_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/professional_promatch_data.csv)
 
 ### Features
 * **match_id**: unique ID used to identify individual matches
