@@ -10,6 +10,8 @@
 ## Data Collection Process
 * [Dota API](https://docs.opendota.com/)
     * Rate limited to 60 requests per minute and 50k per month
+* API in action [HERE](https://www.opendota.com/)
+
 1. Initially collected "match_ids" from "Pro Matches" API endpoint for:
     * All International Matches
     * All "Premier" tournaments (prize pool > ~250k, or qualifying tournament for the International)
