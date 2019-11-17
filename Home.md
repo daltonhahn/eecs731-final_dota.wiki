@@ -1,5 +1,5 @@
 # DotA 2
-* 5 on 5
+* 5 on 5 team-based battles.  Two teams, "Radiant" and "Dire"
 * Map with 3 main "lanes", with "jungle" in between, river runs through the middle of the map
 * Base objective, destroy the other team's "base" - big thing in their corner
 * Players all choose a single character with different abilities and fight each other to become stronger
