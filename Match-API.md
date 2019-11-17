@@ -1,14 +1,15 @@
 [API Endpoint](https://api.opendota.com/api/matches/) + "match_id"
 
 ## Overview
-* Returns a list of professional matches and general data about the match
-* API is called with an optional parameter of "less_than_match_id" which returns 100 matches that have a match_id less than the provided parameter
-* In order to collect all relevant pro-match metadata for the project, this API was called using all match_ids to collect the entirety of the dataset relevant to our study
+* Returns data features about a SINGLE match
+* API is called with a single, required parameter "match_id"
+* In order to collect all relevant match data for the project, this API was called using all match_ids to collect the entirety of the dataset relevant to our study
 
 ## Data Collected
-* International Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/international_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/international_promatch_data.csv)
-* Premier Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/premier_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/premier_promatch_data.csv)
-* Professional Pro_Match Data - [https://dota-match-ids.s3.amazonaws.com/promatch_csvs/professional_promatch_data.csv](https://dota-match-ids.s3.amazonaws.com/promatch_csvs/professional_promatch_data.csv)
+* International Raw Match Data - 
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_full.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_full.csv)
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_1000.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_1000.csv)
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_100.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_100.csv)
 
 ### Features
 * **match_id**: unique ID used to identify individual matches
