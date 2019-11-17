@@ -21,3 +21,8 @@
 * **dire_score**: number of kills the Dire team had when the match ended
 * **radiant_win**: boolean of whether the Radiant team won the match
 * **radiant**: "whether the team/player/hero was on the Radiant team" (Not sure if this field matters - DH)
+
+## Data Collected
+* International Pro_Match Data - [s3://dota-match-ids/promatch_csvs/international_promatch_data.csv](s3://dota-match-ids/promatch_csvs/international_promatch_data.csv)
+* Premier Pro_Match Data - [s3://dota-match-ids/promatch_csvs/premier_promatch_data.csv](s3://dota-match-ids/promatch_csvs/premier_promatch_data.csv)
+* Professional Pro_Match Data - [s3://dota-match-ids/promatch_csvs/professional_promatch_data.csv](s3://dota-match-ids/promatch_csvs/professional_promatch_data.csv)
