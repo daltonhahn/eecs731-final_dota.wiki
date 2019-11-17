@@ -16,7 +16,7 @@
 * **leagueid**: unique ID used to identify the league within which the match was played
 * **league_name**: name of league
 * **series_id**: ID for determining which series a match was played in during a tournament/league
-* **series_type**: **NEED TO FIND THIS**
+* **series_type**: 1 = Best of 2 or 3, 2 = Best of 5, Best of 1 = 0
 * **radiant_score**: number of kills the Radiant team had when the match ended
 * **dire_score**: number of kills the Dire team had when the match ended
 * **radiant_win**: boolean of whether the Radiant team won the match
