@@ -4,7 +4,8 @@
 * Base objective, destroy the other team's "base" - big thing in their corner
 * Players all choose a single character with different abilities and fight each other to become stronger
 * Process of choosing characters is called a "draft" and during this time, players will "pick and ban" characters from the selection pool
-* 
+* The International is a yearly tournament held every July/August and is the most exclusive and prestigious tournament for the game.  The prize pool for this tournament has broken many records and in recent years has exceeded 20 million dollars.
+
 
 ## Data Collection Process
 * [Dota API](https://docs.opendota.com/)
