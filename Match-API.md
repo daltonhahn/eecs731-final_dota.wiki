@@ -11,6 +11,11 @@
     * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_1000.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_1000.csv)
     * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_100.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/international_raw_match_100.csv)
 
+* Premier Raw Match Data - 
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_full.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_full.csv)
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_1000.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_1000.csv)
+    * [https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_100.csv](https://dota-match-ids.s3.amazonaws.com/raw_match_csvs/premier_raw_match_100.csv)
+
 ### Features
 **NOTE**: Features with a "!" before them in the following list are not included in the dataset either because they consume too much space, or because they are features that do not effect the gameplay or performance.
 
