@@ -21,7 +21,7 @@
 
 * **match_id**: unique ID used to identify individual matches
 * **barracks_status_dire**: bitmap of dire barracks status at the end of a match (63 [111111] = all barracks alive)
-* **barracks_status_radiant**: bitmap of radiantbarracks status at the end of a match (63 [111111] = all barracks alive)
+* **barracks_status_radiant**: bitmap of radiant barracks status at the end of a match (63 [111111] = all barracks alive)
 * **chat[{}]**: collection of chat from the match
 * **cluster**: something to do with the region the match was played in
 * **cosmetics{ }**: cosmetic items that the players are using for their in-game characters
