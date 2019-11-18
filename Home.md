@@ -32,3 +32,9 @@
 2. Find the links for the data along with some general information on what was collected [HERE](s3-data)
 
 ## Ideas for Processing and Performing Analysis
+1. Regression: how many kills happened in the game.
+2. Bayesian Stats on Picks/Bans
+3. Classification using strictly Heroes selected for win/loss
+4. Forecasting team to win International the next year according to this year’s results
+5. Basic stats on Radiant vs. Dire win/loss
+6. Is a hero too powerful based on results of matches and picks?
