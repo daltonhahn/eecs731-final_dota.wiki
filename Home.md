@@ -38,3 +38,10 @@
 4. Forecasting team to win International the next year according to this year’s results
 5. Basic stats on Radiant vs. Dire win/loss
 6. Is a hero too powerful based on results of matches and picks?
+***
+* Patrick - #2
+* Natalie - #5
+* Gio - #4
+* Dalton - #1
+* Koyel - 
+
